@@ -8,7 +8,7 @@ const PORT = process.env.PORT;
 
 app.use(
   cors({
-    origin: "*",
+    origin: ["https://ansh-portfolio-swart.vercel.app/", "http://localhost:8080"],
   }),
 );
 app.use(express.json());
